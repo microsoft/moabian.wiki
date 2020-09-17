@@ -7,7 +7,7 @@ git clone https://github.com/microsoft/moabian moab
 
 # remove credentials in moab/.git
 
-time sudo moab/os/setup		# 10 min
+time sudo moab/os/setup		# 7 min
 sudo reboot now
 
 time sudo moab/sw/setup 2.4
