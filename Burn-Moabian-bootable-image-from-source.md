@@ -3,7 +3,7 @@ ssh pi@raspberrypi.local
 
 export LC_ALL=C.UTF-8
 sudo apt install -yq git
-git install https://github.com/microsoft/moabian moab
+git clone https://github.com/microsoft/moabian moab
 
 # remove credentials in moab/.git
 
