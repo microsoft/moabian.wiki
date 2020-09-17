@@ -10,7 +10,7 @@ git clone https://github.com/microsoft/moabian moab
 time sudo moab/os/setup		# 7 min
 sudo reboot now
 
-time moab/sw/setup 2.4
+time moab/sw/setup 2.4          # 12 min
 docker load < /boot/brain.77b0.tar.gz
 docker tag 7 moab/brain:latest
 up
