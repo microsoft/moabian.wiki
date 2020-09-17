@@ -1,7 +1,7 @@
 ```bash
+ssh pi@raspberrypi.local
 
 export LC_ALL=C.UTF-8
-ssh pi@raspberrypi.local
 sudo apt install -yq git
 git install https://github.com/microsoft/moabian moab
 
