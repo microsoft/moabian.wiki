@@ -19,7 +19,6 @@ down
 
 sudo rm /boot/token
 sudo rm /boot/brain*
-sudo rm -rf moab/.git
  rm .bash_history
  sudo shutdown now
 
