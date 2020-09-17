@@ -1,3 +1,5 @@
+```bash
+
 export LC_ALL=C.UTF-8
 ssh pi@raspberrypi.local
 sudo apt install -yq git
@@ -20,7 +22,5 @@ sudo rm /boot/brain*
 sudo rm -rf moab/.git
  rm .bash_history
  sudo shutdown now
- 
-(test power button shutdown)
 
-# CLEAR HISTORY
+```
