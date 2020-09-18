@@ -11,8 +11,12 @@ time sudo moab/os/setup		# 7 min
 sudo reboot now
 
 time moab/sw/setup 2.4          # 12 min
-docker load < /boot/brain.77b0.tar.gz
-docker tag 7 moab/brain:latest
+
+wget -q https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b0.tar.gz
+docker load < brain.77b0.tar.gz
+rm brain.77b0.tar.gz
+docker tag 77b0 moab/brain:latest
+
 up
 diagnose
 down
