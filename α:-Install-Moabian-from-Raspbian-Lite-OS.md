@@ -3,8 +3,7 @@
 Turn a blank Raspberry Pi OS Lite image into the Moabian image
 developer machine (in about 25 minutes).
 
-Make a Raspberry Pi OS microSD card
------------------------------------
+#### Make a bootable Raspberry Pi OS microSD card
 
 Download the [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/).
 
