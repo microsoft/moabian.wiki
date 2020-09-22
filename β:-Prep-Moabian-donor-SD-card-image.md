@@ -32,12 +32,13 @@ cat /dev/null > ~/.bash_history && history -c && sudo shutdown now
 ### Eject and insert into card reader on macOS
 
 # on mac w/STICK
+```bash
 cd containers
 scp pi-dev:containers/control.sha.tar
 pigz control.sha.tar
 cd usbstick
 make-stick.sh
-
+```
 
 # on clean-pi, mount STICK 
 lsblk
