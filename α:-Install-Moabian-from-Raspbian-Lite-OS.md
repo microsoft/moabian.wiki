@@ -26,7 +26,7 @@ touch /Volumes/boot/ssh
 
 #### 1. SSH into the pi
 
-Install the Raspberry Pi OS Lite chip into your Moab and boot it.
+Install the Raspberry Pi OS Lite chip into your Moab and boot it. Then from your host machine:
 
 ```sh
 ssh pi@raspberrypi.local
@@ -45,20 +45,22 @@ time sudo moab/os/setup
 sudo reboot now
 ```
 
-#### Build moab/control docker image
+#### 3. Build the moab/control docker image
 
 ```sh
 ssh pi@moab.local
 moab/sw/setup 2.4  # 6 minutes
 ```
 
-#### Install moab/brain image
+#### 4. Install the moab/brain docker image
 
 > TODO: until github.com/microsoft/moabian: contact Scott until suitable download spot is found
 
 ```sh
-docker load < /boot/brain.77b0.tar.gz
+wget -q https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b0.tar.gz
+docker load < brain.77b0.tar.gz
 docker tag 77b0 moab/brain:latest
+rm brain.77b0.tar.gz
 ```
 
 #### Balance some ping-pong balls
