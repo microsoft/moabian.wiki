@@ -48,7 +48,7 @@ sudo reboot now
 
 ```sh
 ssh pi@moab.local
-moab/sw/setup 2.4  # 6 minutes
+moab/sw/setup 2.4.1  # 6 minutes
 ```
 
 #### 4. Install the moab/brain docker image
