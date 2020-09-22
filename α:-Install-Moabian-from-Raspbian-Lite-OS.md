@@ -90,42 +90,24 @@ All commands below assume current directory is `~/moab`
 ```sh
 host % ssh pi@moab.local
 
-cd moab/sw/scripts
+cd moab/sw
 
-sudo scripts/packages     # ~8m : (for compilers, etc.) 
-sudo scripts/bcm2835      # 10s : makes /usr/local/lib/libbcm2835.a
-sudo scripts/pymoab       # 30s : makes /usr/local/lib/libmoab.a
+sudo bin/packages     # ~8m : (for compilers, etc.) 
+sudo bin/bcm2835      # 10s : makes /usr/local/lib/libbcm2835.a
+sudo bin/pymoab       # 30s : makes /usr/local/lib/libmoab.a
 sudo pip3 install -r requirements.txt
 
-# Run moab now two ways:
-sudo scripts/start              # will auto start a brain
-sudo python3 main.py            # without a brain
 
+
+# Run moab now in one of two ways:
+down                        # ensure docker version isn't running
+sudo bin/start              # will auto start a brain
+sudo python3 main.py        # without a brain
+
+# press Ctrl-C to quit
 
 ```
 
-Optional: One-time Host Keys Setup
-----------------------------------
-
-Generate a Github [personal access token](https://github.com/settings/tokens).
-
-Name it **moab**. Check "repo", then Generate Token button.  Save
-contents on your host to a file called `token` and copy it to the pi:
-
-```sh
-scp token pi@raspberrypi.local:.
-password: raspberry
-```
-
-Now you can log in with simply `ssh moab`.
-
-99. IMPORTANT
-
-```sh
-docker save sha > ~/control.sha.tar
-```
-> clear hidden files from ~
-> tag that moab/control docker image
 
 Development Tips
 ================
@@ -137,9 +119,9 @@ If you plan on developing on the Moab unit, do this section first.
 cd ~/.ssh
 cat <EOF >> config
 Host moab
-    Hostname raspberrypi.local
+    Hostname moab.local
     User pi
-    IdentityFile ~/.ssh/moab
+    IdentityFile ~/.ssh/moabkey
 EOF
 ```
 
@@ -147,72 +129,7 @@ EOF
 
 ```sh
 cd ~/.ssh
-ssh-keygen -f moab -t ed25519
-ssh-add moab
-ssh-copy-id -i m2 pi@moab.local
+ssh-keygen -f moabkey -t ed25519
+ssh-add moabkey
+ssh-copy-id -i moabkey pi@moab.local
 ```
-
-#### 3. Switch to a better shell: zsh
-
-```bash
-sudo apt install -y --no-install-recommends neovim zsh git
-git clone https://github.com/scottstanfield/dmz
-dmz/install.sh      # ignore error on solarized8_flat (hit enter)
-chsh -s /usr/bin/zsh
-exit                # log back in from host
-```
-
-# on mac w/STICK
-cd containers
-scp pi-dev:containers/control.sha.tar
-pigz control.sha.tar
-cd usbstick
-make-stick.sh
-
-# Burn Raspbian lite
-> Burn rpi os lite on 16GB microSD
-> put back in moab and boot (w/HDMI)
-
-# on clean-pi, mount STICK 
-lsblk
-sudo mount /dev/sda1 /mnt
-tar xvf /mnt/moabian.tar
-sudo moabian/install.sh
-sudo reboot now
-
-# now you have a clean Moabian, but no docker containers
-
-# reboot
-sudo mount /dev/sda1 /mnt
-/mnt/containers/dockerload.sh       # don't run this as sudo
-
-sudo mount /dev/sda1 /mnt
-> gunzip -c /mnt/brain1.tar.gz | docker load
-> gunzip -c /mnt/moab-control.tar.gz | docker load
-> docker tag 77b0 moab/brain
-> docker tag 77b0 moab/brain:2.0
-> docker tag e49c moab/moab-control
-> docker tag e49c moab/moab-control:2.2
-
-history -c
- sudo shutdown now
-
-# back on macOS
-
-a) do a block copy of the sd card (20 min. for 16 GB microSD)
-b) use pishrink.sh on the raw image to create the FINAL img
-
-https://github.com/Drewsif/PiShrink
-
-```sh
-diskutil list           # locate the microSD /dev/disk4 
-sudo dcfldd if=/dev/disk2 of=moabian.img
-scp moabian.img moana:sdcard
-ssh moana
-sudo ./pishrink.sh -v -a -p -Z moabian.img
-```
-
-# helpful raspbian / debian commands
-
-lsmod       # show installed linux modules
-uname -r    # show linux version (5.4.51-v7l+ GNU?Linux)
