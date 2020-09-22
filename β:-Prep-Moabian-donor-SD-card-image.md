@@ -8,13 +8,11 @@ ssh pi@raspberrypi.local
 export LC_ALL=C.UTF-8
 sudo apt install --no-install-recommends -yq git
 git clone https://github.com/microsoft/moabian moab
-
-# remove credentials in moab/.git
-
-time sudo moab/os/setup		# 7 min
+sudo moab/os/setup
 sudo reboot now
 
-time moab/sw/setup 2.4.1          # 12 min
+ssh pi@moab.local
+moab/sw/setup 2.4.1
 
 wget -q https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b0.tar.gz
 docker load < brain.77b0.tar.gz
