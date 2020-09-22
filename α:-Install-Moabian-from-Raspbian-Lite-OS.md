@@ -36,13 +36,12 @@ password: raspberry
 #### 2. Clone Moabian and install
 
 ```sh
-sudo apt install -yq git 
-git clone https://@github.com/microsoft/moabian moab
-time sudo moab/os/setup
-```
+sudo apt install -yq git
 
-Now reboot:
-```sh
+git clone --branch dev https://github.com/microsoft/moabian moab  # for dev branch testing
+git clone https://github.com/microsoft/moabian moab               # for main branch testing
+
+time sudo moab/os/setup
 sudo reboot now
 ```
 
