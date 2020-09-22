@@ -1,3 +1,5 @@
+# β PLAN
+
 ```bash
 ssh pi@raspberrypi.local
 
