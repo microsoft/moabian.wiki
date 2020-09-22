@@ -6,7 +6,7 @@ After testing all aspects of alpha, now repeat, but stop after building containe
 ssh pi@raspberrypi.local
 
 export LC_ALL=C.UTF-8
-sudo apt install -yq git
+sudo apt install --no-install-recommends -yq git
 git clone https://github.com/microsoft/moabian moab
 
 # remove credentials in moab/.git
