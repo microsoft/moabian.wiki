@@ -78,7 +78,7 @@ All commands below assume current directory is `~/moab`
 | Stop controller | `down` |
 | Start controller | `up` |
 | Restart controller | `restart` |
-| Lift plate half-way for level testing | `zaxis 0.5` |
+| Lift plate half-way for level testing | `level 0.5` |
 | Quick firmware restart | `fw-restart` |
 | Shutdown Moab | Hold down power button 3 sec or `sudo shutdown now` |
 
