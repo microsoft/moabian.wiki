@@ -15,7 +15,7 @@ password: raspberry
 sudo apt update -y
 sudo apt upgrade -y
 sudo reboot now
-``
+```
 
 #### 2. Clone Moabian and install
 
