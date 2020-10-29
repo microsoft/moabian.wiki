@@ -34,19 +34,10 @@ cd
 moab/sw/setup 2.4.1  # 6 minutes
 ```
 
-#### 4. Install the moab/brain docker image
-
-```sh
-wget -q https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b0.tar.gz
-docker load < brain.77b0.tar.gz
-docker tag 77b0 moab/brain:latest
-rm brain.77b0.tar.gz
-```
-
 #### Balance some ping-pong balls
 
 ```sh
-up
+up                # press y when prompted to continue
 ```
 
 #### Commands
