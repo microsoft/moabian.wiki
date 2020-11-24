@@ -32,7 +32,14 @@ sudo moab/os/setup              # 5 minutes
 sudo reboot now
 ```
 
-#### 5. Build the moab/control docker image
+#### 5. SSH into the pi again
+
+```sh
+ssh pi@moab.local
+password: raspberry
+```
+
+#### 6. Build the moab/control docker image
 
 ```sh
 sudo rm /usr/local/bin/{testmoab,ufetch,motd}       # only for 2.1 --> 2.4.1
@@ -40,7 +47,7 @@ cd
 moab/sw/setup 2.4.1  # 6 minutes
 ```
 
-#### 6. Balance some ping-pong balls
+#### 7. Balance some ping-pong balls
 
 ```sh
 up                # press y when prompted to continue
