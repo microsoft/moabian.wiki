@@ -9,15 +9,21 @@ ssh pi@moab.local
 password: raspberry
 ```
 
-#### 1. Upgrade Raspbian OS from 4.19 to 5.4
+#### 2. Upgrade Raspbian OS from 4.19 to 5.4
 
 ```sh
 sudo apt update -y
 sudo apt upgrade -y
 sudo reboot now
 ```
+#### 3. SSH into the pi again
 
-#### 2. Clone Moabian and install
+```sh
+ssh pi@moab.local
+password: raspberry
+```
+
+#### 4. Clone Moabian and install
 
 ```sh
 rm -rf moab moabian
@@ -26,7 +32,7 @@ sudo moab/os/setup              # 5 minutes
 sudo reboot now
 ```
 
-#### 3. Build the moab/control docker image
+#### 5. Build the moab/control docker image
 
 ```sh
 sudo rm /usr/local/bin/{testmoab,ufetch,motd}       # only for 2.1 --> 2.4.1
@@ -34,7 +40,7 @@ cd
 moab/sw/setup 2.4.1  # 6 minutes
 ```
 
-#### Balance some ping-pong balls
+#### 6. Balance some ping-pong balls
 
 ```sh
 up                # press y when prompted to continue
