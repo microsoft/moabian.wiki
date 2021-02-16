@@ -1,4 +1,4 @@
-Moab serial number > 50 (M2-00000050) are version Moabian 2.4.1. 
+Moab serial number > 50 (M2-00000050) are version Moabian 2.4.1.  
 Follow these steps to upgrade to v3 (as of Feb 16, 2021, in beta). 
 
 #### 1. SSH to moab
