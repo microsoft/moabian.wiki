@@ -1,0 +1,82 @@
+Moab serial number > 50 (M2-00000050) are version Moabian 2.4.1. 
+Follow these steps to upgrade to v3 (as of Feb 16, 2021, in beta). 
+
+#### 1. SSH to moab
+
+```sh
+ssh pi@moab.local
+password: raspberry
+```
+
+#### 2. Get version 3 and update
+
+```bash
+down
+cd moab
+git stash
+git pull
+git checkout v3
+sudo os/setup       # takes about 6 minutes
+sudo reboot now
+```
+
+#### 3. Log back in
+
+This saves the log to `/tmp/log.csv` and enables the debug window
+
+```sh
+cd moab/sw
+p run.py -l -d
+p run.py -l -d -c brain
+p run.py -l -lf log.csv -d -c custom1
+```
+
+#### 4. Start the web server manually
+
+In a new terminal window, ssh to pi@moab.local
+
+```
+p moab/sw/stream/app.py
+```
+
+
+#### Commands
+
+| To... | Type |
+| ----- | ---- |
+| Level 1 Diagnostic | `diagnose` | 
+| Stop brains | `down` |
+| Start brains | `up` |
+| Restart brains | `restart` |
+| Quick firmware restart | `fw-reset` |
+| Shutdown Moab | Hold down power button 3 sec or `sudo shutdown now` |
+
+
+
+Development Tips
+================
+
+If you plan on developing on the Moab unit, do this section first.
+
+#### 1. Set up an ssh shortcut
+```sh
+cd ~/.ssh
+cat <EOF >> config
+Host moab
+    Hostname moab.local
+    User pi
+    IdentityFile ~/.ssh/moabkey
+EOF
+```
+
+#### 2. Setup an ssh keypair to share with your moab.
+
+```sh
+cd ~/.ssh
+ssh-keygen -f moabkey -t ed25519
+ssh-add moabkey
+ssh-copy-id -i moabkey pi@moab.local
+```
+
+
+
