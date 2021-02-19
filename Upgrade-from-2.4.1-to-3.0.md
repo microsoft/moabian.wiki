@@ -59,6 +59,9 @@ Development Tips
 If you plan on developing on the Moab unit, do this section first.
 
 #### 1. Set up an ssh shortcut
+
+On your computer (Mac):
+
 ```sh
 cd ~/.ssh
 cat <EOF >> config
