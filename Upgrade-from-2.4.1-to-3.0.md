@@ -14,7 +14,7 @@ password: raspberry
 down
 cd moab
 git stash
-git pull
+git fetch
 git checkout v3
 sudo os/setup       # takes about 6 minutes
 sudo reboot now
