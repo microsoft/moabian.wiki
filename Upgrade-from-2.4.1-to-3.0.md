@@ -58,7 +58,15 @@ Development Tips
 
 If you plan on developing on the Moab unit, do this section first.
 
-#### 1. Set up an ssh shortcut
+#### 1. Setup an ssh keypair to share with your moab.
+
+```sh
+cd ~/.ssh
+ssh-keygen -f moabkey -t ed25519
+ssh-copy-id -i moabkey pi@moab.local
+```
+
+#### 2. Set up an ssh shortcut
 
 On your computer (Mac):
 
@@ -70,14 +78,6 @@ Host moab
     User pi
     IdentityFile ~/.ssh/moabkey
 EOF
-```
-
-#### 2. Setup an ssh keypair to share with your moab.
-
-```sh
-cd ~/.ssh
-ssh-keygen -f moabkey -t ed25519
-ssh-copy-id -i moabkey pi@moab.local
 ```
 
 
