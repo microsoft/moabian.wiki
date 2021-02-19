@@ -64,7 +64,7 @@ On your computer (Mac):
 
 ```sh
 cd ~/.ssh
-cat <EOF >> config
+cat <<EOF >> config
 Host moab
     Hostname moab.local
     User pi
@@ -77,7 +77,6 @@ EOF
 ```sh
 cd ~/.ssh
 ssh-keygen -f moabkey -t ed25519
-ssh-add moabkey
 ssh-copy-id -i moabkey pi@moab.local
 ```
 
