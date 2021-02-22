@@ -22,7 +22,7 @@ sudo reboot now
 
 #### 3. Log back in
 
-This saves the log to `/tmp/log.csv` and enables the debug window
+This saves the log to `log.csv` and enables the debug window
 
 ```sh
 cd moab/sw
