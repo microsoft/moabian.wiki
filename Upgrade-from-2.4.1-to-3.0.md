@@ -26,7 +26,9 @@ This saves the log to `/tmp/log.csv` and enables the debug window
 
 ```sh
 cd moab/sw
-p run.py -l -d
+p run.py
+p run.py -d                              # show camera view in web page
+p run.py -l -d                           
 p run.py -l -d -c brain
 p run.py -l -lf log.csv -d -c custom1
 ```
