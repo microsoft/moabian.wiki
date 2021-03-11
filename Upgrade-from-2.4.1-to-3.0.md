@@ -22,6 +22,8 @@ sudo reboot now
 
 #### 3. Log back in
 
+```diagnose```
+
 This saves the log to `log.csv` and enables the debug window
 
 ```sh
