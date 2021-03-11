@@ -22,7 +22,7 @@ sudo reboot now
 
 #### 3. Log back in
 
-```diagnose.    # if tests fail see troubleshooting guide```
+```diagnose    # if tests fail see troubleshooting guide```
 
 This saves the log to `log.csv` and enables the debug window
 
