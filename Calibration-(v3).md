@@ -10,7 +10,7 @@ Moab calibration consists of 3 components:
 
 These calibration values are updated in one set.
 
-1. In the menu, navigate to and select **Calibration**. Follow the prompts on the Moab screen. If calibration is successful, the Ball Hue and Position values will be displayed.
+1. In the menu, navigate to and select **CALIBRATION**. Follow the prompts on the Moab screen. If calibration is successful, the Ball Hue and Position values will be displayed.
 
 ## Bias (Plate level) calibration
 
