@@ -1,4 +1,4 @@
-# Moab Calibration (v3)
+## Calibration Components
 
 Moab calibration consists of 3 components:
 
