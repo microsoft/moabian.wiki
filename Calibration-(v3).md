@@ -14,16 +14,39 @@ These calibration values are updated in one set.
 
 ## Bias (Plate level) calibration
 
-ssh into moab
+1. ssh into moab
 
-Open the bot.json file
+```sh
+ssh pi@moab.local
+password: raspberry
+```
 
-Update the offsets with integer values.
+2. Navigate to and open the ```bot.json``` file using your favorite file editor.
 
-Save the file.
+```sh
+cd moab
+```
 
-```down
-up```
+3. Update the servo offsets with integer values.
 
-re
+```sh
+    "servo_offsets": [
+        0.0,
+        0.0,
+        0.0
+    ]
+```
+
+4. Save the file.
+
+5. Restart the docker container
+
+```sh
+down
+up
+```
+
+6. On Moab, navigate to and select **CALIBRATION**. Follow the prompts on the Moab screen.
+
+7. Navigate to and select **CALIB INFO**. The BIAS will be updated with the servo offset values.
 
