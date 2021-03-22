@@ -49,6 +49,7 @@ pi@moab~ $
 ```bash
 down
 cd moab
+
 cp docker-compose.yml ~
 git reset --hard && git clean -f -d
 
@@ -66,11 +67,8 @@ This saves the log to `log.csv` and enables the debug window
 
 ```sh
 cd moab/sw
-p run.py
-p run.py -d                              # show camera view in web page
-p run.py -l -d                           
-p run.py -l -d -c brain
-p run.py -l -lf log.csv -d -c custom1
+p menu.py
+p menu.py -vv                   
 ```
 
 #### 4. Start the web server manually
