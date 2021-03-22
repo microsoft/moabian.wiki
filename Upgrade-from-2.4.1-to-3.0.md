@@ -49,10 +49,11 @@ pi@moab~ $
 ```bash
 down
 cd moab
-git stash
+cp docker-compose.yml ~
+git reset --hard && git clean -f -d
+
 git fetch
 git checkout v3
-git pull
 sudo os/setup       # takes about 6 minutes
 sudo reboot now
 ```
