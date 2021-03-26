@@ -29,7 +29,6 @@ cd moab
 git fetch
 git reset --hard
 git checkout v3
-cp bin/template.yml docker-compose.yml
 sudo os/setup
 sudo reboot now
 ```
