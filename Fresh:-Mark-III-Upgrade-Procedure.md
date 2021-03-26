@@ -26,11 +26,10 @@ password: raspberry
 down
 cd moab
 
-
 git fetch
 git checkout v3
 cp bin/template.yml docker-compose.yml
-sudo os/setup       # takes about 6 minutes
+sudo os/setup
 sudo reboot now
 ```
 
