@@ -44,7 +44,7 @@ diagnose
 - Joystick
 - PID
 - Brain1
-- Webserver
+- Webserver (go to BOT INFO and type IP Address into web browser.)
 
 
 
