@@ -47,4 +47,6 @@ diagnose
 - Webserver (go to BOT INFO and type IP Address into web browser. Got to JOYSTICK and camera view should show in web browser)
 
 
+#### 5. Shutdown
 
+Hold power button for 3 seconds
