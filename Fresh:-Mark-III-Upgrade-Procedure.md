@@ -1,7 +1,10 @@
 Moab serial number > 50 (M2-00000236) are version Moabian 2.4.1.  
 Follow these steps to upgrade to v3 (as of Feb 16, 2021, in beta). 
 
-Prerequisite: Connect Moab to your network via ethernet or wifi
+Pre-requisites:
+* Connect Moab to your network via ethernet.
+* Attach a keyboard
+* Attach an HDMI monitor
 
 #### 1. Login to Moab
 
