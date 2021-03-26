@@ -37,7 +37,7 @@ sudo reboot now
 diagnose
 ```
 
-4. Test
+#### 4. Test
 
 - Joystick
 - PID
