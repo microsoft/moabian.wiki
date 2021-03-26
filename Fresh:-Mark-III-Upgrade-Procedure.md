@@ -41,10 +41,12 @@ diagnose
 
 #### 4. Test
 
+- Bot INFO (get IP Address)
+- Webserver (type IP Address into web browser)
+- Calibrate (x2)
 - Joystick
 - PID
 - Brain1
-- Webserver (go to BOT INFO and type IP Address into web browser. Got to JOYSTICK and camera view should show in web browser)
 
 
 #### 5. Shutdown
