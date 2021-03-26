@@ -1,0 +1,42 @@
+Moab serial number > 50 (M2-00000050) are version Moabian 2.4.1.  
+Follow these steps to upgrade to v3 (as of Feb 16, 2021, in beta). 
+
+Prerequisite: Connect Moab to your network via ethernet or wifi
+
+#### 1. Login to Moab
+
+(Option 1) ssh into Moab
+```sh
+ssh pi@moab.local
+password: raspberry
+```
+
+(Option 2) Connect Moab to an HDMI monitor and USB keyboard.
+```sh
+username: pi
+password: raspberry
+```
+
+#### 2. Get version 3 and update
+
+```bash
+down
+cd moab
+
+
+git fetch
+git checkout v3
+cp bin/template.yml docker-compose.yml
+sudo os/setup       # takes about 6 minutes
+sudo reboot now
+```
+
+#### 3. Log back in
+
+```
+diagnose
+```
+
+
+
+
