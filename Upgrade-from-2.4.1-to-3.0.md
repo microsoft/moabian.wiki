@@ -55,6 +55,7 @@ git reset --hard && git clean -f -d
 
 git fetch
 git checkout main
+git pull
 sudo os/setup       # takes about 6 minutes
 sudo reboot now
 ```
