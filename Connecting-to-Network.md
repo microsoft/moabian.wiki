@@ -59,12 +59,15 @@ free [here](https://code.visualstudio.com/).
 Click on the Extensions icon on the left, and search "Remote - ssh" as
 shown in the following example. Click **Install**.
 
-   ![VSCode1](images/VSCode1.png)
+
+[[https://github.com/microsoft/moabian/tree/main/docs/images/VSCode1.png|alt=octocat]]
 
 3. Add a new SSH host. Open the Command Palette through the **View**
 menu as shown in the following screenshot:
 
-    ![VSCode2](https://github.com/microsoft/moabian/tree/main/docs/images/VSCode2.png)
+[[https://github.com/microsoft/moabian/tree/main/docs/images/VSCode2.png|alt=octocat]]
+
+
 
     Search for the command **Remote-SSH: Add New SSH Host...** as shown
     in the following screenshot:
