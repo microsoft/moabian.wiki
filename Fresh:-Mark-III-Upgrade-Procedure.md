@@ -28,7 +28,7 @@ cd moab
 
 git fetch
 git reset --hard
-git checkout v3
+git checkout main
 sudo os/setup
 sudo reboot now
 ```
