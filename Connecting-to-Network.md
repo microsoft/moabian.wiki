@@ -64,7 +64,7 @@ shown in the following example. Click **Install**.
 3. Add a new SSH host. Open the Command Palette through the **View**
 menu as shown in the following screenshot:
 
-    ![VSCode2](images/VSCode2.png)
+    ![VSCode2](https://github.com/microsoft/moabian/tree/main/docs/images/VSCode2.png)
 
     Search for the command **Remote-SSH: Add New SSH Host...** as shown
     in the following screenshot:
