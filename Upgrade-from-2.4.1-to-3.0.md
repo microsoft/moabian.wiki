@@ -54,8 +54,7 @@ cp docker-compose.yml ~
 git reset --hard && git clean -f -d
 
 git fetch
-git checkout v3
-git pull
+git checkout main
 sudo os/setup       # takes about 6 minutes
 sudo reboot now
 ```
@@ -72,13 +71,6 @@ p menu.py
 p menu.py -vv                   
 ```
 
-#### 4. Start the web server manually
-
-In a new terminal window, ssh to pi@moab.local
-
-```
-p moab/sw/stream/app.py
-```
 
 
 #### Commands
@@ -89,7 +81,8 @@ p moab/sw/stream/app.py
 | Stop brains | `down` |
 | Start brains | `up` |
 | Restart brains | `restart` |
-| Quick firmware restart | `fw-reset` |
+| Quick firmware restart | `bot reset` |
+| Bot CLI commands | `bot` |
 | Shutdown Moab | Hold down power button 3 sec or `sudo shutdown now` |
 
 
