@@ -9,3 +9,11 @@ This documentation will walk you through connecting Moab to your local network, 
 3. Check to make sure you have the latest Moab software. See [Check for software updates](https://github.com/microsoft/moabian/blob/docs-update/docs/software-update.md) for instructions.
 
 4. For optimal performance, you will need to calibrate your Moab. See [Calibration](https://github.com/microsoft/moabian/blob/docs-update/docs/calibration.md) for instructions.
+
+5. To view the camera stream, follow the [View Camera Stream](https://github.com/microsoft/moabian/blob/main/docs/view-camera-stream.md) instructions.
+
+6. To train and export your own brain, follow the [Train and Export a Brain](https://github.com/microsoft/moabian/blob/main/docs/train-and-export-brain.md) instructions.
+
+7. To deploy a brain to the hardware, follow the [Deploy a Brain](https://github.com/microsoft/moabian/blob/main/docs/deploy-brain.md) instructions.
+
+If you run into any issues, see [Troubleshooting](https://github.com/microsoft/moabian/blob/main/docs/troubleshooting.md).
