@@ -15,3 +15,7 @@
 [Deploy a Brain](https://github.com/microsoft/moabian/blob/main/docs/deploy-brain.md)
 
 [Troubleshooting](https://github.com/microsoft/moabian/blob/main/docs/troubleshooting.md)
+
+## Additional Resources
+
+[Autonomous Systems Deep Dive](https://innovation.microsoft.com/en-us/exploring-autonomous-systems)
