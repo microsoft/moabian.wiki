@@ -43,8 +43,7 @@ password: raspberry
 
 ```sh
 sudo rm /usr/local/bin/{testmoab,ufetch,motd}       # only for 2.1 --> 2.4.1
-cd
-moab/sw/setup 2.4.1  # 6 minutes
+./moab/sw/setup 2.4.1  # 6 minutes
 ```
 
 #### 7. Balance some ping-pong balls
