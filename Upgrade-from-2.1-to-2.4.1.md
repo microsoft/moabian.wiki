@@ -28,8 +28,9 @@ password: raspberry
 ```sh
 rm -rf moab moabian
 git clone https://github.com/microsoft/moabian moab
+cd moab
 git checkout v2.4.1
-sudo moab/os/setup              # 5 minutes
+sudo os/setup              # 5 minutes
 sudo reboot now
 ```
 
