@@ -1,3 +1,9 @@
+High-level
+
+a) clear bash history
+a) eject card; block copy the SD card (20 min. for 16 GB microSD). 
+b) use pishrink.sh on the raw image in Linux to create the final, burnable img
+
 First step, setup Moabian per [Install Moabian v3.0 from scratch](https://github.com/microsoft/moabian/wiki/%CE%B1:-Install-Moabian-3.0-from-scratch). 
 
 Then log in to remove history and shut down.
@@ -8,12 +14,6 @@ cat /dev/null > ~/.bash_history && history -c && sudo shutdown now
 
 ```
 
-### Eject and insert into card reader on macOS
-
-# high-level
-
-a) do a block copy of the SD card (20 min. for 16 GB microSD)
-b) use pishrink.sh on the raw image in Linux to create the final, burnable img
 
 https://github.com/Drewsif/PiShrink
 
