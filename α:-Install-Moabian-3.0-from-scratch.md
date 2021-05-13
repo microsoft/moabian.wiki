@@ -56,6 +56,7 @@ docker tag 77b0 moab/brain:latest
 rm brain.77b0.tar.gz
 docker images
 sudo reboot 0
+diagnose
 ```
 
 #### 5. Test it
