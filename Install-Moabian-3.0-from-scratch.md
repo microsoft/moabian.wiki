@@ -1,5 +1,3 @@
-# α PLAN
-
 Turn a blank Raspberry Pi OS Lite image into the Moabian image
 developer machine (in about 25 minutes).
 
