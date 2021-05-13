@@ -36,11 +36,13 @@ password: raspberry
 
 ```sh
 sudo apt update -y
-sudo apt install -yq git
+sudo apt install -y git
 
 git clone https://github.com/microsoft/moabian moab
 
-sudo moab/os/setup
+sudo moab/os/setup. # takes 12 minutes: it will fail on step 8 by design
+sudo reboot now     # log back in
+sudo moab/os/setup  # second pass now has the HAT wired up to the Pi for flashing
 sudo reboot now
 ```
 
@@ -52,8 +54,13 @@ wget -q https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b
 docker load < brain.77b0.tar.gz
 docker tag 77b0 moab/brain:latest
 rm brain.77b0.tar.gz
+docker images
 sudo reboot 0
 ```
+
+#### 5. Test it
+
+Calibrate your Moab. Then run Joystick, PID and Brain mode.
 
 Password-less SSH Access
 ========================
