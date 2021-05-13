@@ -1,8 +1,8 @@
 High-level
 
-a) clear bash history
-a) eject card; block copy the SD card (20 min. for 16 GB microSD). 
-b) use pishrink.sh on the raw image in Linux to create the final, burnable img
+a) clear bash history. 
+a) eject card; block copy the SD card (20 min. for 16 GB microSD).  
+b) use pishrink.sh on the raw image in Linux to create the final, burnable img. 
 
 First step, setup Moabian per [Install Moabian v3.0 from scratch](https://github.com/microsoft/moabian/wiki/%CE%B1:-Install-Moabian-3.0-from-scratch). 
 
