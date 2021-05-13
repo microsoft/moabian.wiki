@@ -1,28 +1,9 @@
 # β PLAN
 
-After testing all aspects of alpha, now repeat, but stop after building container.
+Make sure 
 
 ```bash
-ssh pi@raspberrypi.local
-
-export LC_ALL=C.UTF-8
-sudo apt install --no-install-recommends -yq git
-git clone https://github.com/microsoft/moabian moab
-sudo moab/os/setup
-sudo reboot now
-
-ssh pi@moab.local
-moab/sw/setup 2.4.1
-
-wget -q https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b0.tar.gz
-docker load < brain.77b0.tar.gz
-docker tag 77b0 moab/brain:latest
-rm brain.77b0.tar.gz
-
-up
-diagnose
-down
-
+rm -f $HISTFILE && unset HISTFILE && 
 cat /dev/null > ~/.bash_history && history -c && sudo shutdown now
 
 ```
