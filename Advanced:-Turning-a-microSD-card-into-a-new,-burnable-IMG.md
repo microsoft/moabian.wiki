@@ -1,6 +1,6 @@
-# β PLAN
+First step Moabian per [Install Moabian v3.0 from scratch](https://github.com/microsoft/moabian/wiki/%CE%B1:-Install-Moabian-3.0-from-scratch). 
 
-Make sure [Install Moabian v3.0 from scratch](https://github.com/microsoft/moabian/wiki/%CE%B1:-Install-Moabian-3.0-from-scratch). Then log in to remove history and shut down.
+Then log in to remove history and shut down.
 
 ```bash
 rm -f $HISTFILE && unset HISTFILE && 
