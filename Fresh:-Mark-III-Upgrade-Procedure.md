@@ -45,11 +45,18 @@ diagnose
 - Check splash for valid IP Address 
 
  · IP         192.168.1.200
+
  · Kernel     Linux 5.4.51-v7l+ armv7l
+
+
  · Load       0.18 0.32 0.28
+
  · CPU        53.1° C
+
  · URL        https://aka.ms/moab
+
  · FW         3.0.30.0971024
+
  ○ Moabian    3.0.30
 
  (if IP Address looks like above 192.168....  not starting with 169 or 127 )
