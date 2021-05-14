@@ -53,6 +53,7 @@ docker load < brain.77b0.tar.gz
 docker tag 77b0 moab/brain:latest
 rm brain.77b0.tar.gz
 docker images
+sudo moab/bin/flash moab/fw/v3.bin
 sudo reboot 0
 diagnose
 ```
