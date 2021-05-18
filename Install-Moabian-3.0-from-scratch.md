@@ -48,7 +48,7 @@ sudo reboot now
 
 ```sh
 cd
-wget -q https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b0.tar.gz
+wget https://github.com/microsoft/moabian/releases/download/v.2.4.0/brain.77b0.tar.gz
 docker load < brain.77b0.tar.gz
 docker tag 77b0 moab/brain:latest
 rm brain.77b0.tar.gz
