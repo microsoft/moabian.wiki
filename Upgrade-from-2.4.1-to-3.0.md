@@ -61,9 +61,13 @@ sudo reboot now
 ```
 
 #### 3. Log back in
+SSH back into Moab. 
 
 ```diagnose    # if tests fail see troubleshooting guide```
 
+If all tests pass, the upgrade is complete.
+
+#### Save log files
 This saves the log to `log.csv` and enables the debug window
 
 ```sh
@@ -71,8 +75,6 @@ cd moab/sw
 p menu.py
 p menu.py -vv                   
 ```
-
-
 
 #### Commands
 
