@@ -54,9 +54,8 @@ cp docker-compose.yml ~
 git reset --hard && git clean -f -d
 
 git fetch
-git checkout main
-git pull
-sudo os/setup       # takes about 6 minutes
+git checkout $(git describe --tags $(git rev-list --tags --max-count=1)) # Get the latest tagged release
+sudo os/setup # takes about 6 minutes
 sudo reboot now
 ```
 
