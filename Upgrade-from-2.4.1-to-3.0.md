@@ -50,7 +50,6 @@ pi@moab~ $
 down
 cd moab
 
-cp docker-compose.yml ~
 git reset --hard && git clean -f -d
 
 git fetch
