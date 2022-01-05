@@ -31,18 +31,9 @@ Last login: Mon Sep 21 22:52:35 2020 from fe80::46e:8b9a:a58b:7a79%eth0
  · URL        https://aka.ms/moab
  ○ Moabian    2.4.1
 
-
-SSH is enabled and the default password for the 'pi' user has not been changed.
-This is a security risk - please login as the 'pi' user and type 'passwd' to set a new password.
-
-
-Wi-Fi is currently blocked by rfkill.
-Use raspi-config to set the country before use.
-
 pi@moab~ $
 
 ```
-
 
 #### 2. Get version 3 and update
 
