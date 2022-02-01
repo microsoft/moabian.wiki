@@ -28,6 +28,7 @@ sudo ./pishrink.sh -v -a -p -Z moabian.img
 ```
 
 # helpful raspbian / debian commands
-
+```
 lsmod       # show installed linux modules
 uname -r    # show linux version (5.4.51-v7l+ GNU?Linux)
+```
