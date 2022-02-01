@@ -18,10 +18,11 @@ cat /dev/null > ~/.bash_history && history -c && sudo shutdown now
 https://github.com/Drewsif/PiShrink
 
 ```sh
-brew install dcfldd
-diskutil list           # locate the microSD /dev/disk4 
-sudo dcfldd if=/dev/disk2 of=moabian.img
-scp moabian.img moana:sdcard
+brew install dcfldd pigz
+diskutil list                              # locate the microSD /dev/disk4 
+sudo dcfldd if=/dev/disk2 of=moabian.img   # binary copy of the microSD card to local file
+pigz moabian.img                           # parallel compression of a 16GB or 32GB file
+scp moabian.img moana:sdcard               # move to a Linux machine for pishrink.sh
 ssh moana
 sudo ./pishrink.sh -v -a -p -Z moabian.img
 ```
