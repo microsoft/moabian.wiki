@@ -21,7 +21,11 @@ python3 menu.py --kiosk --kiosk-timeout 5 --kiosk-dump-location 2
 
 To make your Moab boot up in kiosk mode, you need to edit a system file.
 
+https://github.com/microsoft/moabian/blob/main/os/services/menu.service#L10
+
 
 ```bash
-python3 menu.py --kiosk --kiosk-timeout 300 --kiosk-dump-location 2
+cd ~/moab/os/services
+nano menu.service
+
 ```
