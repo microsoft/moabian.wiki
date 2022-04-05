@@ -38,6 +38,5 @@ Follow these steps on the command line:
 cd ~/moab/os/services
 nano menu.service
 # make the change above and save the file
-sudo systemctl enable menu.service
-sudo reboot now
+sudo systemctl restart menu.service
 ```
