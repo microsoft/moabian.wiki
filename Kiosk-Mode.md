@@ -19,13 +19,25 @@ python3 menu.py --kiosk --kiosk-timeout 5 --kiosk-dump-location 2
 
 ### To make kiosk mode permanent
 
-To make your Moab boot up in kiosk mode, you need to edit a system file.
-
+To make your Moab boot up in kiosk mode, you will need to edit a line in `menu.service` which is located in 
 https://github.com/microsoft/moabian/blob/main/os/services/menu.service#L10
 
+_Before:_
+```
+ExecStart=/usr/bin/python3 menu.py --debug --verbose --reset
+```
+
+_After:_
+```
+ExecStart=/usr/bin/python3 menu.py --debug --verbose --reset --kiosk
+```
+
+Follow these steps on the command line:
 
 ```bash
 cd ~/moab/os/services
 nano menu.service
-
+# make the change above and save the file
+sudo systemctl enable menu.service
+sudo reboot now
 ```
