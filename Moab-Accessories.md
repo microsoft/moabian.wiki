@@ -8,3 +8,5 @@ The following list of helpful accessories and tools for the Moab hardware:
 
 4. Overhead camera for giving remote demos and remote troubleshooting, such as [this](https://store.ipevo.com/IPEVO-VZ-R-HDMIUSB-Dual-Mode-8-MP-Document-Camera_p_22.html).
 
+5. MicroSD-to-SD card reader so you can burn a new image on your computer.
+
