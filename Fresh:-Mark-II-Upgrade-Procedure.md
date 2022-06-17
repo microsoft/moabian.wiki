@@ -71,7 +71,7 @@ sudo reboot 0
 - Restart (Tap power button - Take note if Moab shuts down instead of restarting)
 
 
-#### 5. Shutdown
+#### 4. Shutdown
 
 Hold power button for 3 seconds
 
