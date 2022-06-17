@@ -43,13 +43,7 @@ level
 sudo reboot 0
 ```
 
-#### 3. Log back in
-
-```
-diagnose
-```
-
-#### 4. Test
+#### 3. Log back in and Test
 
 - Check splash for valid IP Address 
 
