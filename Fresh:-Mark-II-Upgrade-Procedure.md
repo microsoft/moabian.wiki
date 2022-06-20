@@ -1,3 +1,5 @@
+Mark II robots (serial number ending in 43 through 235). 
+
 From v3.1.1 image to latest v3.2:
 https://github.com/microsoft/moabian/releases/tag/v3.1.1
 
@@ -10,19 +12,16 @@ Pre-requisites:
 
 #### 1. Login to Moab
 
-(Option 1) ssh into Moab
-```sh
-ssh pi@moab.local
-password: raspberry
-```
-
-(Option 2) Connect Moab to an HDMI monitor and USB keyboard.
+Connect Moab to an HDMI monitor and USB keyboard.
 ```sh
 username: pi
 password: raspberry
 ```
 
 #### 2.  First Boot on 3.1 image and update
+
+Get latest code and update firmware.
+
 ```sh
 cd moab
 git pull
