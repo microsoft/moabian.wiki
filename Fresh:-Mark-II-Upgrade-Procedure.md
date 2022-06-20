@@ -1,12 +1,12 @@
-Follow these steps to upgrade to v3 (as of Feb 16, 2021, in beta). 
+From v3.1.1 image to latest v3.2:
+https://github.com/microsoft/moabian/releases/tag/v3.1.1
 
 Pre-requisites:
-* Open Moab and remove SD Card
-* Burn 3.1 image on SD Card
 
+* Open Moab and remove SD Card
+* Burn 3.1.1 image on SD Card (download from assets https://github.com/microsoft/moabian/releases/tag/v3.1.1)
 * Connect Moab to your network via ethernet.
-* Attach a keyboard
-* Attach an HDMI monitor
+* Attach a keyboard and HDMI monitor for console access
 
 #### 1. Login to Moab
 
