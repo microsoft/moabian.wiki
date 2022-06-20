@@ -25,44 +25,30 @@ password: raspberry
 #### 2.  First Boot on 3.1 image and update
 ```sh
 cd moab
-
 git pull
-
 sudo os/setup
-
 sudo bin/flash /home/pi/moab/fw/v3.1.bin
-
 sudo cp os/files/etc/environment /etc/environment
-
 restart
-
 diagnose
-
 level
-
 sudo reboot 0
 ```
 
 #### 3. Log back in and Test
 
-- Check splash for valid IP Address 
+- Check splash for something like this:
 
- · IP         192.168.1.200
-
+```
+ · IP         192.168.x.x
  · Kernel     Linux 5.4.51-v7l+ armv7l
-
-
  · Load       0.18 0.32 0.28
-
  · CPU        53.1° C
-
  · URL        https://aka.ms/moab
-
  · FW         3.1.3561226
 
  ○ Moabian    3.2.0
-
- (if IP Address looks like above 192.168....  not starting with 169 or 127 )
+```
 
 - Calibrate (x2)
 - Joystick
