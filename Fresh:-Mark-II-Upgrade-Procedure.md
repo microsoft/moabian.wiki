@@ -18,7 +18,7 @@ username: pi
 password: raspberry
 ```
 
-#### 2.  First Boot on 3.1 image and update
+#### 2.  First Boot on 3.1 image and update to 3.2
 
 Get latest code and update firmware.
 
