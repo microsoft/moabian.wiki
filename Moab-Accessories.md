@@ -10,5 +10,5 @@ The following list of helpful accessories and tools for the Moab hardware:
 
 5. MicroSD-to-SD card reader so you can burn a new image on your computer.
 
-6. [Pelican case](https://www.pelican.com/us/en/product/cases/air/1555?sku=015550-0001-240) to safely transport your Moab. Minimum interior dimensions 18 1/2" wide (for Moab + power supply) x 13" deep (11" for Moab + 1" padding on either side) x 5" tall (3" for Moab + 1" foam padding). 
+6. [Pelican case](https://www.pelican.com/us/en/product/cases/air/1555?sku=015550-0001-240) to safely transport your Moab. Minimum interior dimensions 18 1/2" wide (for Moab + power supply) x 13" deep (11" for Moab + 1" padding on either side) x 5" tall (3" for Moab + 1" foam padding). The [SKB laptop case](https://skbstore.com/product/14-laptop-case/) works well.
 
