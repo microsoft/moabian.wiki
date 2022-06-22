@@ -28,10 +28,10 @@ git pull
 sudo os/setup
 sudo bin/flash /home/pi/moab/fw/v3.1.bin
 sudo cp os/files/etc/environment /etc/environment
-sudo restart 0
+sudo reboot 0
 diagnose
 level
-sudo reboot 0
+sudo shutdown 0
 ```
 
 #### 3. Log back in and Test
