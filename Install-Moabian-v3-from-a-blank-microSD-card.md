@@ -3,23 +3,23 @@ developer machine (in about 25 minutes).
 
 #### Make a bootable Raspberry Pi OS microSD card
 
-Download the [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/).
+1. Download the [Raspberry Pi Imager](https://www.raspberrypi.org/blog/raspberry-pi-imager-imaging-utility/) (v1.7.2 as of this time)
 
-For the OS, choose "Raspberry Pi OS (other)" and select **Raspberry Pi
-OS Lite (32-bit)**. This is tested with release 2020-08-20 (Linux Kernel 5.4).
+2. For the OS, choose "Raspberry Pi OS (other)" and select **Raspberry Pi
+OS Lite (Legacy)**. Debian "Buster" 2022-04-04. This is tested with release 2020-08-20 (Linux Kernel 5.10).
 
-You'll need an 8GB microSD card or greater. 
+<img width="792" alt="image" src="https://user-images.githubusercontent.com/58437613/188054145-c77ee79b-1b40-4815-aef0-3346e8222857.png">
 
-These steps assume a Cat-5 connected Moab to your home network, with
-mDNS on your host.
+3. You'll need an 8GB microSD card or greater. Insert and choose that storage device.
 
-After burning, you must enable SSH access (it's off by default).
-Reinsert it into your host and create a file called `ssh` on the `/boot`
-partition. On macOS:
+4. Click the GEAR icon, enable SSH, and set the password for the `pi` user. Typically `raspberry` has been used, but you can change it here. Leave the default username `pi`.
 
-```sh
-touch /Volumes/boot/ssh
-```
+<img width="546" alt="image" src="https://user-images.githubusercontent.com/58437613/188054281-95b8640e-7780-49cf-9eb9-ab4bd4e89d1f.png">
+
+It's at this point, you may pre-configure your Wi-Fi:
+
+<img width="478" alt="image" src="https://user-images.githubusercontent.com/58437613/188054689-3afcb41a-09ec-4bea-aa3a-eca72181904c.png">
+
 
 #### 1. SSH into the pi
 
@@ -33,7 +33,7 @@ password: raspberry
 #### 2. Clone Moabian and install
 
 ```sh
-sudo apt update -y
+sudo apt update -y && sudo apt upgrade -y
 sudo apt install -y git
 
 git clone https://github.com/microsoft/moabian moab
