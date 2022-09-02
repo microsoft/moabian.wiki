@@ -38,7 +38,7 @@ sudo apt install -y git
 
 git clone https://github.com/microsoft/moabian moab
 
-sudo moab/os/setup. # takes 12 minutes: it will fail on step 8 by design
+sudo moab/os/setup  # takes 12 minutes: it will fail on step 8 by design
 sudo reboot now     # log back in
 sudo moab/os/setup  # second pass now has the HAT wired up to the Pi for flashing
 sudo reboot now
