@@ -60,6 +60,11 @@ diagnose
 
 #### 5. Test it
 
+Both `splash` and `diagnose` are useful for quick tests.
+
+<img width="772" alt="image" src="https://user-images.githubusercontent.com/58437613/188331901-fabafacb-e2eb-4020-b350-0dde8b4c08d6.png">
+
+
 Calibrate your Moab. Then run Joystick, PID and Brain mode.
 
 Password-less SSH Access
