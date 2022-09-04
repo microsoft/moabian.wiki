@@ -60,34 +60,9 @@ diagnose
 
 #### 5. Test it
 
-Both `splash` and `diagnose` are useful for quick tests.
+The command line utilities `splash`, `diagnose` and `brains` are useful for quick tests.
 
-<img width="772" alt="image" src="https://user-images.githubusercontent.com/58437613/188331901-fabafacb-e2eb-4020-b350-0dde8b4c08d6.png">
+<img width="944" alt="image" src="https://user-images.githubusercontent.com/58437613/188331981-2a1ce1ab-7f63-46bb-9af5-556925e87c09.png">
 
 
 Calibrate your Moab. Then run Joystick, PID and Brain mode.
-
-Password-less SSH Access
-========================
-
-If you plan on developing on the Moab unit, do this section first.
-
-#### 1. Set up an ssh shortcut
-```sh
-cd ~/.ssh
-cat <EOF >> config
-Host moab
-    Hostname moab.local
-    User pi
-    IdentityFile ~/.ssh/moabkey
-EOF
-```
-
-#### 2. Setup an ssh keypair to share with your moab.
-
-```sh
-cd ~/.ssh
-ssh-keygen -f moabkey -t ed25519
-ssh-add moabkey
-ssh-copy-id -i moabkey pi@moab.local
-```
