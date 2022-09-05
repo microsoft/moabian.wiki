@@ -35,16 +35,21 @@ password: raspberry
 ```sh
 sudo apt update -y && sudo apt upgrade -y
 sudo apt install -y git
-
-git clone https://github.com/microsoft/moabian moab
-
+git clone --depth=1 https://github.com/microsoft/moabian moab
 sudo moab/os/setup  # takes 12 minutes: it will fail on step 8 by design
 sudo reboot now     # log back in
-sudo moab/os/setup  # second pass now has the HAT wired up to the Pi for flashing
+
+# after 2nd login:
+sudo moab/os/flash  # second pass now has the HAT wired up to the Pi for flashing
 sudo reboot now
+
+# after 3rd login:
+splash
+diagnose
+brains
 ```
 
-#### 4. Install the moab/brain docker image
+#### 4. (Optional) Install the moab/brain docker image if missing
 
 ```sh
 cd
