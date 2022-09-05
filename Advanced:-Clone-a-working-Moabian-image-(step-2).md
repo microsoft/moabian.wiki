@@ -8,7 +8,12 @@ First step, setup Moabian per [Install Moabian v3.0 from scratch](https://github
 
 Then log in to remove history and shut down.
 
+> first two lines from https://github.com/Drewsif/PiShrink/blob/master/pishrink.sh#L319
+> but skipping /var/log/nginx folder and sshd keys
+
 ```bash
+sudo rm -rvf /var/cache/apt/archives/* /var/lib/dhcpcd5/* /var/tmp/* /tmp/*
+sudo rm -vf /var/log/*
 rm -f $HISTFILE && unset HISTFILE && 
 cat /dev/null > ~/.bash_history && history -c && sudo shutdown now
 
@@ -34,6 +39,9 @@ sudo ./pishrink.sh -v -a -p -Z moabian.img
 diskutil list
 sudo dcfldd if=/dev/disk4 of=moabian.img bs=4k
 time docker run --platform=linux/amd64 --privileged=true --rm --volume $(pwd):/workdir:rw mgomesborges/pishrink pishrink -pv moabian.img v3.img
+
+time docker run --platform=linux/amd64 --privileged=true --rm --volume $(pwd):/workdir:rw mgomesborges/pishrink pishrink -v moabian.img v3.img
+
 pigz v3.img
 ```
 
