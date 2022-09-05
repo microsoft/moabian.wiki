@@ -14,6 +14,7 @@ cat /dev/null > ~/.bash_history && history -c && sudo shutdown now
 
 ```
 
+# version 1
 
 https://github.com/Drewsif/PiShrink
 
@@ -25,6 +26,15 @@ pigz moabian.img                           # parallel compression of a 16GB or 3
 scp moabian.img moana:sdcard               # move to a Linux machine for pishrink.sh
 ssh moana
 sudo ./pishrink.sh -v -a -p -Z moabian.img
+```
+
+# version 2 (using Docker for pishrink)
+
+```
+diskutil list
+sudo dcfldd if=/dev/disk4 of=moabian.img bs=4k
+time docker run --platform=linux/amd64 --privileged=true --rm --volume $(pwd):/workdir:rw mgomesborges/pishrink pishrink -pv moabian.img v3.img
+pigz v3.img
 ```
 
 # helpful raspbian / debian commands
