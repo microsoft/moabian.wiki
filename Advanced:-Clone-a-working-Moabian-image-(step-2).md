@@ -19,8 +19,7 @@ cat /dev/null > ~/.bash_history && history -c && sudo shutdown now
 
 ```
 
-# version 1
-
+# DEPRECATED
 https://github.com/Drewsif/PiShrink
 
 ```sh
@@ -33,33 +32,17 @@ ssh moana
 sudo ./pishrink.sh -v -a -p -Z moabian.img
 ```
 
-# version 2 (using Docker for pishrink)
+# USE THIS (using Docker for pishrink)
 
 ```
 diskutil list
 sudo dcfldd if=/dev/disk4 of=moabian.img bs=4k
-time docker run --platform=linux/amd64 --privileged=true --rm --volume $(pwd):/workdir:rw mgomesborges/pishrink pishrink -pv moabian.img v3.img
-
-time docker run --platform=linux/amd64 --privileged=true --rm --volume $(pwd):/workdir:rw mgomesborges/pishrink pishrink -v moabian.img v3.img
-
+docker run --platform=linux/amd64 --privileged=true --rm --volume $(pwd):/workdir:rw mgomesborges/pishrink pishrink -v moabian.img v3.img
 pigz v3.img
 ```
 
-### CAUTION: problems with the docker pishrink method currently
 
-Requires booting on console and running the following. Will be fixed.
 
-1. missing sshd keys so can't ssh
-```
-sudo dpkg-reconfigure sshopenssh-server
-```
-
-2. nginx /var/log/nginx folder got nuked by pishrink
-```
-sudo mkdir /var/log/nginx
-sudo chown -R www-data:www-data /var/log/nginx
-sudo chmod -R 755 /var/log/nginx
-```
 
 # helpful raspbian / debian commands
 ```
