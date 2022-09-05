@@ -26,7 +26,7 @@ https://github.com/Drewsif/PiShrink
 ```sh
 brew install dcfldd pigz
 diskutil list                              # locate the microSD /dev/disk4 
-sudo dcfldd if=/dev/disk2 of=moabian.img   # binary copy of the microSD card to local file
+sudo dcfldd if=/dev/disk2 of=moabian.img bs=4k  # binary copy of the microSD card to local file
 pigz moabian.img                           # parallel compression of a 16GB or 32GB file
 scp moabian.img moana:sdcard               # move to a Linux machine for pishrink.sh
 ssh moana
