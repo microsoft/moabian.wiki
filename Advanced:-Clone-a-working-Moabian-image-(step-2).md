@@ -37,6 +37,22 @@ time docker run --platform=linux/amd64 --privileged=true --rm --volume $(pwd):/w
 pigz v3.img
 ```
 
+### CAUTION: problems with the docker pishrink method currently
+
+Requires booting on console and running the following. Will be fixed.
+
+1. missing sshd keys so can't ssh
+```
+sudo dpkg-reconfigure sshopenssh-server
+```
+
+2. nginx /var/log/nginx folder got nuked by pishrink
+```
+sudo mkdir /var/log/nginx
+sudo chown -R www-data:www-data /var/log/nginx
+sudo chmod -R 755 /var/log/nginx
+```
+
 # helpful raspbian / debian commands
 ```
 lsmod       # show installed linux modules
