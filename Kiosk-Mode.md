@@ -29,7 +29,7 @@ ExecStart=/usr/bin/python3 menu.py --debug --verbose --reset
 
 _After:_
 ```
-ExecStart=/usr/bin/python3 menu.py --debug --verbose --reset --kiosk
+ExecStart=/usr/bin/python3 menu.py --debug --verbose --reset --kiosk --kiosk-timeout 5 --kiosk-dump-location 2
 ```
 
 Follow these steps on the command line:
