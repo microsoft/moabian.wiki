@@ -1,12 +1,11 @@
 Mark II robots (serial number ending in 43 through 235). 
-
-From v3.1.1 image to latest v3.2:
-https://github.com/microsoft/moabian/releases/tag/v3.1.1
+Latest (v3.3) image:
+https://github.com/microsoft/moabian/releases/tag/v3.3.0
 
 Pre-requisites:
 
 * Open Moab and remove SD Card
-* Burn 3.1.1 image (moab.v3.1.1.img.gz) on SD Card (download from assets https://github.com/microsoft/moabian/releases/tag/v3.1.1)
+* Burn 3.3.0 image (moab.v3.3.0.img.gz) on SD Card (download from assets https://github.com/microsoft/moabian/releases/tag/v3.3.0)
 * Connect Moab to your network via ethernet.
 * Attach a keyboard and HDMI monitor for console access
 
@@ -24,11 +23,11 @@ Get latest code and update firmware.
 
 ```sh
 cd moab
+git checkout $(git describe --tags $(git rev-list --tags --max-count=1)) # Get the latest tagged release
 git pull
 sudo os/setup
-sudo bin/flash /home/pi/moab/fw/v3.1.bin
-sudo cp os/files/etc/environment /etc/environment
 sudo reboot 0
+
 diagnose
 level
 sudo shutdown 0
@@ -46,7 +45,7 @@ sudo shutdown 0
  · URL        https://aka.ms/moab
  · FW         3.1.3561226
 
- ○ Moabian    3.2.0
+ ○ Moabian    3.3.0
 ```
 
 - Calibrate (x2)
