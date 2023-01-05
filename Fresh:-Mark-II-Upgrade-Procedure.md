@@ -5,7 +5,7 @@ https://github.com/microsoft/moabian/releases/tag/v3.3.0
 Pre-requisites:
 
 * Open Moab and remove SD Card
-* Burn 3.3.0 image (moab.v3.3.0.img.gz) on SD Card (download from assets https://github.com/microsoft/moabian/releases/tag/v3.3.0)
+* Burn 3.3.0 image (v3.3.0.img.gz) on SD Card (download from assets https://github.com/microsoft/moabian/releases/tag/v3.3.0)
 * Connect Moab to your network via ethernet.
 * Attach a keyboard and HDMI monitor for console access
 
