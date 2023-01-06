@@ -23,8 +23,6 @@ Get latest code and update firmware.
 
 ```sh
 cd moab
-git checkout $(git describe --tags $(git rev-list --tags --max-count=1)) # Get the latest tagged release
-git pull
 sudo os/setup
 sudo reboot 0
 
@@ -38,14 +36,15 @@ sudo shutdown 0
 - Check splash for something like this:
 
 ```
- · IP         192.168.x.x
- · Kernel     Linux 5.4.51-v7l+ armv7l
- · Load       0.18 0.32 0.28
- · CPU        53.1° C
- · URL        https://aka.ms/moab
- · FW         3.1.3561226
+ · IP         http://192.168.1.200
+ · OS         Raspbian GNU/Linux 10 (buster)
+ · Kernel     Linux 5.10.103-v7l+ armv7l
+ · Load       0.01 0.14 0.12
+ · CPU        47.2° C
+ · URL        https://aka.ms/moabian
+ · FW         3.3.2301608
 
- ○ Moabian    3.3.0
+ ○ Moabian    3.3.0 · main:D177 # this will be current branch
 ```
 
 - Calibrate (x2)
