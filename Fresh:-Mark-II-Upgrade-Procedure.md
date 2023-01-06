@@ -17,9 +17,9 @@ username: pi
 password: raspberry
 ```
 
-#### 2.  First Boot on 3.1 image and update to 3.2
+#### 2.  Update firmware to 3.3
 
-Get latest code and update firmware.
+Update firmware and reboot device.
 
 ```sh
 cd moab
